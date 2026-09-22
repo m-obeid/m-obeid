@@ -20,11 +20,11 @@ const mohamad = {
   job: "student",
   country: "de",
   schoolType: "42 Wolfsburg",
-  schoolGrade: "Future Pisciner",
+  schoolGrade: "Pisciner",
   personalityType: "INFP",
   pronouns: "he" | "him",
-  code: ["JavaScript", "HTML", "CSS", "Python", "C#"],
-  tools: [Node, DotNet, VisualStudio, VisualStudioCode, Bootstrap, MongoDB],
+  code: ["JavaScript", "HTML", "CSS", "Python", "C#", "Shell", "Rust", "C"],
+  tools: [Node, DotNet, VisualStudio, VisualStudioCode, Bootstrap, MongoDB, GTK, Adwaita],
   smartphone: "Google Pixel 7 Pro Obsidian 128GB",
   tablet: "Apple iPad Pro (2021) 256GB",
   mainSetup:
@@ -34,7 +34,7 @@ const mohamad = {
     gpu: "NVIDIA QUADRO RTX A2000 Mobile (8GB)",
     ram: "32GB DDR5-4800 CAMM",
     os: "Arch Linux",
-    de: "GNOME 49.2",
+    de: "GNOME 50",
     monitors: ["LG ULTRAWIDE 21:9 28' IPS (2560x1080@75Hz)", "Generic Lenovo 16:10 24' IPS (1920x1200@60Hz)", "Built In Screen (1920x1200@60Hz)"],
     hostname: "whitespace"
   }
@@ -43,7 +43,7 @@ const mohamad = {
 <p align="center">
 <img src="/assets/infobox3.png" alt="Besides playing around with hardware and software, I like playing video games, listening to music, hanging out with my few friends and making digital art.">
 <img src="/assets/infobox2.png" alt="I do all kinds of projects on GitHub. Programming has been for a long time a way for me to cope with my problems. A place to survive, but not to live."><br>
-Last updated: Aug 2026
+Last updated: Sep 2026
 </p>
 
 <img align='right' src="assets/omori_side.png" width="200">
