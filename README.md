@@ -16,13 +16,9 @@
 > [!NOTE]
 > I'm a student at 42 Wolfsburg. Related projects are linked ![here](https://github.com/m-obeid/42)
 
-<a href="https://pocoguy.com" target="_blank">
-    <img width="88" height="31" alt="pocoguy.com" src="/assets/pocoguy.png" />
-</a>
+<a href="https://pocoguy.com" target="_blank"><img width="88" height="31" alt="pocoguy.com" src="/assets/pocoguy.png" /></a>
 
-<a href="https://github.com/m-obeid/Mixtapes" target="_blank">
-    <img width="88" height="31" alt="mixtapes" src="/assets/mixtapes.gif" />
-</a>
+<a href="https://github.com/m-obeid/Mixtapes" target="_blank"><img width="88" height="31" alt="mixtapes" src="/assets/mixtapes.gif" /></a>
 
 
 ```javascript
